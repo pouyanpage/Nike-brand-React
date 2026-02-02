@@ -1,13 +1,119 @@
-body {
+@import url("https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+* {
+  padding: 0;
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  box-sizing: border-box;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+body {
+  font-family: Poppins;
+}
+
+.nike {
+  width: 76px;
+}
+
+.header {
+  margin: 20px 85px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav {
+  cursor: pointer;
+}
+
+.navbar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  column-gap: 20px;
+  list-style: none;
+}
+
+.login-but {
+  padding: 6px 16px;
+  background-color: #d01c28;
+  color: white;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 80px;
+}
+
+.informations {
+  display: flex;
+  flex-direction: column;
+  row-gap: 36px;
+}
+
+.title {
+  font-size: 108px;
+  font-weight: 800;
+  width: 595px;
+  line-height: 108px;
+}
+
+.detail {
+  font-size: 16px;
+  width: 404px;
+  color: #5a5959;
+  font-weight: 600;
+}
+
+.shoes {
+  width: 530px;
+  filter: drop-shadow(32px 32px 24px);
+  -webkit-filter: drop-shadow(32px 32px 24px #0000004d);
+}
+
+.buts {
+  display: flex;
+  align-items: center;
+  /* justify-content: center; */
+  column-gap: 40px;
+}
+
+.shop-but {
+  color: white;
+  background-color: #d01c28;
+  font-size: 24px;
+  padding: 6px 16px;
+  border: none;
+  cursor: pointer;
+}
+
+.category-but {
+  color: #5a5959;
+  font-size: 24px;
+  padding: 6px 16px;
+  border: none;
+  outline: solid 1px;
+  cursor: pointer;
+}
+
+.watermark {
+  width: 32px;
+  height: 32px;
+}
+
+.watermark-detail {
+  color: #5a5959;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.watermarks {
+  display: flex;
+  align-items: center;
+  column-gap: 16px;
+  margin-bottom: 50px;
 }
